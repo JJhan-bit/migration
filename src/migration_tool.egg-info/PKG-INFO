@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: migration-tool
+Version: 0.1.0
+Summary: MySQL to YMatrix migration and validation command line tool
+Requires-Python: >=3.10
+Requires-Dist: PyYAML>=6.0
+Requires-Dist: PyMySQL>=1.1
+Requires-Dist: psycopg2-binary>=2.9
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"

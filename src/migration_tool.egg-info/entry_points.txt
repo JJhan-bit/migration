@@ -1,0 +1,2 @@
+[console_scripts]
+migration-tool = migration_tool.cli:main

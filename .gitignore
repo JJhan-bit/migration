@@ -1,0 +1,5 @@
+# Local runtime configuration with real database credentials.
+config.yaml
+
+# Keep the example config in version control.
+!config.example.yaml

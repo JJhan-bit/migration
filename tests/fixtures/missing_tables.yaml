@@ -1,0 +1,14 @@
+source:
+  type: mysql
+  host: 127.0.0.1
+  port: 3306
+  user: root
+  database: migration_source
+target:
+  type: ymatrix
+  host: 127.0.0.1
+  port: 5432
+  user: ymatrix
+  database: migration_demo
+migration:
+  batch_size: 1000

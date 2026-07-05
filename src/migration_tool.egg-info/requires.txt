@@ -1,0 +1,6 @@
+PyYAML>=6.0
+PyMySQL>=1.1
+psycopg2-binary>=2.9
+
+[dev]
+pytest>=8.0

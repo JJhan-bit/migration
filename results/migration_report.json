@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-07-05T14:06:56.759304+00:00",
+  "source": {
+    "type": "mysql",
+    "host": "127.0.0.1",
+    "port": 3306,
+    "database": "migration_source"
+  },
+  "target": {
+    "type": "ymatrix",
+    "host": "192.168.175.128",
+    "port": 5432,
+    "database": "migration_demo",
+    "schema": "public"
+  },
+  "actions": [
+    "create_tables",
+    "migrate_data",
+    "validate"
+  ],
+  "tables": [
+    "users",
+    "orders",
+    "order_items"
+  ],
+  "batch_size": 1000,
+  "summary": {
+    "overall_status": "PASS",
+    "create_total": 3,
+    "create_success": 3,
+    "migrate_total": 3,
+    "migrate_success": 3,
+    "rows_migrated": 1309,
+    "validation_total": 3,
+    "validation_success": 3
+  },
+  "results": {
+    "create_tables": [
+      {
+        "table_name": "users",
+        "success": true,
+        "ddl": "CREATE TABLE public.users (\n    id BIGINT NOT NULL,\n    username VARCHAR(100) NOT NULL,\n    email VARCHAR(200),\n    profile TEXT,\n    status INTEGER NOT NULL,\n    created_at TIMESTAMP NOT NULL,\n    updated_at TIMESTAMP,\n    PRIMARY KEY (id)\n);",
+        "drop_sql": "DROP TABLE IF EXISTS public.users;",
+        "error": null
+      },
+      {
+        "table_name": "orders",
+        "success": true,
+        "ddl": "CREATE TABLE public.orders (\n    id BIGINT NOT NULL,\n    user_id BIGINT NOT NULL,\n    order_no VARCHAR(64) NOT NULL,\n    amount NUMERIC(12, 2) NOT NULL,\n    status INTEGER NOT NULL,\n    created_at TIMESTAMP NOT NULL,\n    PRIMARY KEY (id)\n);",
+        "drop_sql": "DROP TABLE IF EXISTS public.orders;",
+        "error": null
+      },
+      {
+        "table_name": "order_items",
+        "success": true,
+        "ddl": "CREATE TABLE public.order_items (\n    id BIGINT NOT NULL,\n    order_id BIGINT NOT NULL,\n    product_name VARCHAR(200) NOT NULL,\n    quantity INTEGER NOT NULL,\n    unit_price NUMERIC(12, 2) NOT NULL,\n    remark TEXT,\n    created_at TIMESTAMP NOT NULL,\n    PRIMARY KEY (id)\n);",
+        "drop_sql": "DROP TABLE IF EXISTS public.order_items;",
+        "error": null
+      }
+    ],
+    "migrate_data": [
+      {
+        "table_name": "users",
+        "success": true,
+        "rows_migrated": 103,
+        "batches": 1,
+        "error": null
+      },
+      {
+        "table_name": "orders",
+        "success": true,
+        "rows_migrated": 303,
+        "batches": 1,
+        "error": null
+      },
+      {
+        "table_name": "order_items",
+        "success": true,
+        "rows_migrated": 903,
+        "batches": 1,
+        "error": null
+      }
+    ],
+    "validation": [
+      {
+        "table_name": "users",
+        "success": true,
+        "source_count": 103,
+        "target_count": 103,
+        "row_count_match": true,
+        "source_checksum": "e4a9921fb202d1f121a42ef657de1f2322563b8e8c1b857dd89224c98f725d92",
+        "target_checksum": "e4a9921fb202d1f121a42ef657de1f2322563b8e8c1b857dd89224c98f725d92",
+        "checksum_match": true,
+        "sample_match": true,
+        "sample_mismatches": [],
+        "error": null
+      },
+      {
+        "table_name": "orders",
+        "success": true,
+        "source_count": 303,
+        "target_count": 303,
+        "row_count_match": true,
+        "source_checksum": "3c75b3f08d113b3fd7280c1a99cf2997f4a6aff3c130976479bac49aa72fcde3",
+        "target_checksum": "3c75b3f08d113b3fd7280c1a99cf2997f4a6aff3c130976479bac49aa72fcde3",
+        "checksum_match": true,
+        "sample_match": true,
+        "sample_mismatches": [],
+        "error": null
+      },
+      {
+        "table_name": "order_items",
+        "success": true,
+        "source_count": 903,
+        "target_count": 903,
+        "row_count_match": true,
+        "source_checksum": "6a3242721c54afaca9c72b8b759df37b9db5326ac0353722eedb08bb49b37631",
+        "target_checksum": "6a3242721c54afaca9c72b8b759df37b9db5326ac0353722eedb08bb49b37631",
+        "checksum_match": true,
+        "sample_match": true,
+        "sample_mismatches": [],
+        "error": null
+      }
+    ]
+  }
+}

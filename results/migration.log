@@ -1,0 +1,297 @@
+2026-07-05 18:51:11 [INFO] Loaded config: config.example.yaml
+2026-07-05 18:51:11 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 18:51:11 [INFO] Target: 127.0.0.1/migration_demo
+2026-07-05 18:51:11 [INFO] Tables: users, orders, order_items
+2026-07-05 18:51:11 [INFO] Batch size: 1000
+2026-07-05 18:51:11 [INFO] Result directory: results
+2026-07-05 18:51:11 [INFO] Step 3 complete: config and logging are ready; database migration is not implemented yet.
+2026-07-05 19:02:25 [INFO] Loaded config: config.example.yaml
+2026-07-05 19:02:25 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 19:02:25 [INFO] Target: 127.0.0.1/migration_demo
+2026-07-05 19:02:25 [INFO] Tables: users, orders, order_items
+2026-07-05 19:02:25 [INFO] Batch size: 1000
+2026-07-05 19:02:25 [INFO] Result directory: results
+2026-07-05 19:02:25 [INFO] Step 3 complete: config and logging are ready; database migration is not implemented yet.
+2026-07-05 19:05:10 [INFO] Loaded config: config.example.yaml
+2026-07-05 19:05:10 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 19:05:10 [INFO] Target: 127.0.0.1/migration_demo
+2026-07-05 19:05:10 [INFO] Tables: users, orders, order_items
+2026-07-05 19:05:10 [INFO] Batch size: 1000
+2026-07-05 19:05:10 [INFO] Result directory: results
+2026-07-05 19:05:10 [INFO] Connection check skipped. Use --check-connections to verify database access.
+2026-07-05 19:05:10 [INFO] Database migration is not implemented yet.
+2026-07-05 19:15:08 [INFO] Loaded config: config.example.yaml
+2026-07-05 19:15:08 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 19:15:08 [INFO] Target: 127.0.0.1/migration_demo
+2026-07-05 19:15:08 [INFO] Tables: users, orders, order_items
+2026-07-05 19:15:08 [INFO] Batch size: 1000
+2026-07-05 19:15:08 [INFO] Result directory: results
+2026-07-05 19:15:08 [INFO] Connection check skipped. Use --check-connections to verify database access.
+2026-07-05 19:15:08 [INFO] Database migration is not implemented yet.
+2026-07-05 19:22:50 [INFO] Loaded config: config.example.yaml
+2026-07-05 19:22:50 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 19:22:50 [INFO] Target: 127.0.0.1/migration_demo
+2026-07-05 19:22:50 [INFO] Tables: users, orders, order_items
+2026-07-05 19:22:50 [INFO] Batch size: 1000
+2026-07-05 19:22:50 [INFO] Result directory: results
+2026-07-05 19:22:50 [INFO] Reading MySQL table schemas from information_schema...
+2026-07-05 19:22:50 [ERROR] Schema read failed: Failed to connect to MySQL database migration_source at 127.0.0.1:3306
+2026-07-05 19:42:06 [INFO] Loaded config: config.example.yaml
+2026-07-05 19:42:06 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 19:42:06 [INFO] Target: 127.0.0.1/migration_demo
+2026-07-05 19:42:06 [INFO] Tables: users, orders, order_items
+2026-07-05 19:42:06 [INFO] Batch size: 1000
+2026-07-05 19:42:06 [INFO] Result directory: results
+2026-07-05 19:42:06 [INFO] Reading MySQL table schemas from information_schema...
+2026-07-05 19:42:06 [ERROR] Schema read failed: Failed to connect to MySQL database migration_source at 127.0.0.1:3306: ModuleNotFoundError: No module named 'pymysql'
+2026-07-05 19:46:56 [INFO] Loaded config: config.example.yaml
+2026-07-05 19:46:56 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 19:46:56 [INFO] Target: 127.0.0.1/migration_demo
+2026-07-05 19:46:56 [INFO] Tables: users, orders, order_items
+2026-07-05 19:46:56 [INFO] Batch size: 1000
+2026-07-05 19:46:56 [INFO] Result directory: results
+2026-07-05 19:46:56 [INFO] Reading MySQL table schemas from information_schema...
+2026-07-05 19:48:52 [INFO] Loaded config: config.example.yaml
+2026-07-05 19:48:52 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 19:48:52 [INFO] Target: 127.0.0.1/migration_demo
+2026-07-05 19:48:52 [INFO] Tables: users, orders, order_items
+2026-07-05 19:48:52 [INFO] Batch size: 1000
+2026-07-05 19:48:52 [INFO] Result directory: results
+2026-07-05 19:48:52 [INFO] Reading MySQL table schemas from information_schema...
+2026-07-05 19:48:53 [INFO] Table: users
+2026-07-05 19:48:53 [INFO] Primary key: id
+2026-07-05 19:48:53 [INFO]   id bigint NOT NULL auto_increment
+2026-07-05 19:48:53 [INFO]   username varchar(100) NOT NULL
+2026-07-05 19:48:53 [INFO]   email varchar(200) NULL
+2026-07-05 19:48:53 [INFO]   profile text NULL
+2026-07-05 19:48:53 [INFO]   status int NOT NULL DEFAULT 1
+2026-07-05 19:48:53 [INFO]   created_at datetime NOT NULL
+2026-07-05 19:48:53 [INFO]   updated_at timestamp NULL DEFAULT CURRENT_TIMESTAMP DEFAULT_GENERATED on update CURRENT_TIMESTAMP
+2026-07-05 19:48:53 [INFO] Table: orders
+2026-07-05 19:48:53 [INFO] Primary key: id
+2026-07-05 19:48:53 [INFO]   id bigint NOT NULL auto_increment
+2026-07-05 19:48:53 [INFO]   user_id bigint NOT NULL
+2026-07-05 19:48:53 [INFO]   order_no varchar(64) NOT NULL
+2026-07-05 19:48:53 [INFO]   amount decimal(12,2) NOT NULL
+2026-07-05 19:48:53 [INFO]   status int NOT NULL
+2026-07-05 19:48:53 [INFO]   created_at datetime NOT NULL
+2026-07-05 19:48:53 [INFO] Table: order_items
+2026-07-05 19:48:53 [INFO] Primary key: id
+2026-07-05 19:48:53 [INFO]   id bigint NOT NULL auto_increment
+2026-07-05 19:48:53 [INFO]   order_id bigint NOT NULL
+2026-07-05 19:48:53 [INFO]   product_name varchar(200) NOT NULL
+2026-07-05 19:48:53 [INFO]   quantity int NOT NULL
+2026-07-05 19:48:53 [INFO]   unit_price decimal(12,2) NOT NULL
+2026-07-05 19:48:53 [INFO]   remark text NULL
+2026-07-05 19:48:53 [INFO]   created_at datetime NOT NULL
+2026-07-05 19:48:53 [INFO] Database migration is not implemented yet.
+2026-07-05 19:52:55 [INFO] Loaded config: config.example.yaml
+2026-07-05 19:52:55 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 19:52:55 [INFO] Target: 127.0.0.1/migration_demo
+2026-07-05 19:52:55 [INFO] Tables: users, orders, order_items
+2026-07-05 19:52:55 [INFO] Batch size: 1000
+2026-07-05 19:52:55 [INFO] Result directory: results
+2026-07-05 19:52:55 [INFO] Connection check skipped. Use --check-connections to verify database access.
+2026-07-05 19:52:55 [INFO] Database migration is not implemented yet.
+2026-07-05 19:55:06 [INFO] Loaded config: config.yaml
+2026-07-05 19:55:06 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 19:55:06 [INFO] Target: 127.0.0.1/migration_demo
+2026-07-05 19:55:06 [INFO] Tables: users, orders, order_items
+2026-07-05 19:55:06 [INFO] Batch size: 1000
+2026-07-05 19:55:06 [INFO] Result directory: results
+2026-07-05 19:55:06 [INFO] Generating YMatrix CREATE TABLE SQL from MySQL information_schema...
+2026-07-05 19:55:06 [INFO] DDL for table users:
+CREATE TABLE public.users (
+    id BIGINT NOT NULL,
+    username VARCHAR(100) NOT NULL,
+    email VARCHAR(200),
+    profile TEXT,
+    status INTEGER NOT NULL,
+    created_at TIMESTAMP NOT NULL,
+    updated_at TIMESTAMP,
+    PRIMARY KEY (id)
+);
+2026-07-05 19:55:06 [INFO] DDL for table orders:
+CREATE TABLE public.orders (
+    id BIGINT NOT NULL,
+    user_id BIGINT NOT NULL,
+    order_no VARCHAR(64) NOT NULL,
+    amount NUMERIC(12, 2) NOT NULL,
+    status INTEGER NOT NULL,
+    created_at TIMESTAMP NOT NULL,
+    PRIMARY KEY (id)
+);
+2026-07-05 19:55:06 [INFO] DDL for table order_items:
+CREATE TABLE public.order_items (
+    id BIGINT NOT NULL,
+    order_id BIGINT NOT NULL,
+    product_name VARCHAR(200) NOT NULL,
+    quantity INTEGER NOT NULL,
+    unit_price NUMERIC(12, 2) NOT NULL,
+    remark TEXT,
+    created_at TIMESTAMP NOT NULL,
+    PRIMARY KEY (id)
+);
+2026-07-05 19:55:06 [INFO] Database migration is not implemented yet.
+2026-07-05 20:07:42 [INFO] Loaded config: config.example.yaml
+2026-07-05 20:07:42 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 20:07:42 [INFO] Target: 127.0.0.1/migration_demo
+2026-07-05 20:07:42 [INFO] Tables: users, orders, order_items
+2026-07-05 20:07:42 [INFO] Batch size: 1000
+2026-07-05 20:07:42 [INFO] Result directory: results
+2026-07-05 20:07:42 [INFO] Connection check skipped. Use --check-connections to verify database access.
+2026-07-05 20:07:42 [INFO] Data migration is not implemented yet.
+2026-07-05 20:13:36 [INFO] Loaded config: config.yaml
+2026-07-05 20:13:36 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 20:13:36 [INFO] Target: 192.168.175.128/migration_demo
+2026-07-05 20:13:36 [INFO] Tables: users, orders, order_items
+2026-07-05 20:13:36 [INFO] Batch size: 1000
+2026-07-05 20:13:36 [INFO] Result directory: results
+2026-07-05 20:13:36 [INFO] Creating YMatrix tables from MySQL information_schema...
+2026-07-05 20:13:37 [INFO] Dropping target table if exists: users
+2026-07-05 20:13:37 [INFO] Creating target table: users
+2026-07-05 20:13:37 [INFO] Dropping target table if exists: orders
+2026-07-05 20:13:37 [INFO] Creating target table: orders
+2026-07-05 20:13:37 [INFO] Dropping target table if exists: order_items
+2026-07-05 20:13:37 [INFO] Creating target table: order_items
+2026-07-05 20:13:37 [INFO] Create table summary: 3 succeeded, 0 failed.
+2026-07-05 20:13:37 [INFO] Data migration is not implemented yet.
+2026-07-05 20:21:44 [INFO] Loaded config: config.example.yaml
+2026-07-05 20:21:44 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 20:21:44 [INFO] Target: 127.0.0.1/migration_demo
+2026-07-05 20:21:44 [INFO] Tables: users, orders, order_items
+2026-07-05 20:21:44 [INFO] Batch size: 1000
+2026-07-05 20:21:44 [INFO] Result directory: results
+2026-07-05 20:21:44 [INFO] Connection check skipped. Use --check-connections to verify database access.
+2026-07-05 20:21:44 [INFO] Data migration is not implemented yet.
+2026-07-05 20:23:12 [INFO] Loaded config: config.yaml
+2026-07-05 20:23:12 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 20:23:12 [INFO] Target: 192.168.175.128/migration_demo
+2026-07-05 20:23:12 [INFO] Tables: users, orders, order_items
+2026-07-05 20:23:12 [INFO] Batch size: 1000
+2026-07-05 20:23:12 [INFO] Result directory: results
+2026-07-05 20:23:12 [INFO] Migrating data from MySQL to YMatrix...
+2026-07-05 20:23:12 [INFO] Migrating table: users
+2026-07-05 20:23:12 [INFO] Migrated 3 rows from users
+2026-07-05 20:23:12 [INFO] Migrating table: orders
+2026-07-05 20:23:12 [INFO] Migrated 3 rows from orders
+2026-07-05 20:23:12 [INFO] Migrating table: order_items
+2026-07-05 20:23:12 [INFO] Migrated 3 rows from order_items
+2026-07-05 20:23:12 [INFO] Data migration summary: 3 succeeded, 0 failed, 9 rows migrated.
+2026-07-05 20:23:12 [INFO] Data migration is not implemented yet.
+2026-07-05 20:30:57 [INFO] Loaded config: config.example.yaml
+2026-07-05 20:30:57 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 20:30:57 [INFO] Target: 127.0.0.1/migration_demo
+2026-07-05 20:30:57 [INFO] Tables: users, orders, order_items
+2026-07-05 20:30:57 [INFO] Batch size: 1000
+2026-07-05 20:30:57 [INFO] Result directory: results
+2026-07-05 20:30:57 [INFO] Connection check skipped. Use --check-connections to verify database access.
+2026-07-05 20:30:57 [INFO] Command finished.
+2026-07-05 20:33:43 [INFO] Loaded config: config.yaml
+2026-07-05 20:33:43 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 20:33:43 [INFO] Target: 192.168.175.128/migration_demo
+2026-07-05 20:33:43 [INFO] Tables: users, orders, order_items
+2026-07-05 20:33:43 [INFO] Batch size: 1000
+2026-07-05 20:33:43 [INFO] Result directory: results
+2026-07-05 20:33:43 [INFO] Validating migrated data...
+2026-07-05 20:33:43 [INFO] Validation for users: success=True
+2026-07-05 20:33:43 [INFO] Validation for orders: success=True
+2026-07-05 20:33:43 [INFO] Validation for order_items: success=True
+2026-07-05 20:33:43 [INFO] Validation result for users: rows 3/3 match=True checksum_match=True sample_match=True
+2026-07-05 20:33:43 [INFO] Validation result for orders: rows 3/3 match=True checksum_match=True sample_match=True
+2026-07-05 20:33:43 [INFO] Validation result for order_items: rows 3/3 match=True checksum_match=True sample_match=True
+2026-07-05 20:33:43 [INFO] Validation summary: 3 succeeded, 0 failed.
+2026-07-05 20:33:43 [INFO] Command finished.
+2026-07-05 20:38:16 [INFO] Loaded config: config.example.yaml
+2026-07-05 20:38:16 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 20:38:16 [INFO] Target: 127.0.0.1/migration_demo
+2026-07-05 20:38:16 [INFO] Tables: users, orders, order_items
+2026-07-05 20:38:16 [INFO] Batch size: 1000
+2026-07-05 20:38:16 [INFO] Result directory: results
+2026-07-05 20:38:16 [INFO] Connection check skipped. Use --check-connections to verify database access.
+2026-07-05 20:38:16 [INFO] Command finished.
+2026-07-05 20:39:26 [INFO] Loaded config: config.yaml
+2026-07-05 20:39:26 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 20:39:26 [INFO] Target: 192.168.175.128/migration_demo
+2026-07-05 20:39:26 [INFO] Tables: users, orders, order_items
+2026-07-05 20:39:26 [INFO] Batch size: 1000
+2026-07-05 20:39:26 [INFO] Result directory: results
+2026-07-05 20:39:26 [INFO] Validating migrated data...
+2026-07-05 20:39:27 [INFO] Validation for users: success=True
+2026-07-05 20:39:27 [INFO] Validation for orders: success=True
+2026-07-05 20:39:27 [INFO] Validation for order_items: success=True
+2026-07-05 20:39:27 [INFO] Validation result for users: rows 3/3 match=True checksum_match=True sample_match=True
+2026-07-05 20:39:27 [INFO] Validation result for orders: rows 3/3 match=True checksum_match=True sample_match=True
+2026-07-05 20:39:27 [INFO] Validation result for order_items: rows 3/3 match=True checksum_match=True sample_match=True
+2026-07-05 20:39:27 [INFO] Validation summary: 3 succeeded, 0 failed.
+2026-07-05 20:39:27 [INFO] Wrote JSON report: results\migration_report.json
+2026-07-05 20:39:27 [INFO] Wrote Markdown report: results\migration_report.md
+2026-07-05 20:39:27 [INFO] Command finished.
+2026-07-05 21:04:03 [INFO] Loaded config: config.yaml
+2026-07-05 21:04:03 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 21:04:03 [INFO] Target: 192.168.175.128/migration_demo
+2026-07-05 21:04:03 [INFO] Tables: users, orders, order_items
+2026-07-05 21:04:03 [INFO] Batch size: 1000
+2026-07-05 21:04:03 [INFO] Result directory: results
+2026-07-05 21:04:03 [INFO] Validating migrated data...
+2026-07-05 21:04:03 [INFO] Validation for users: success=True
+2026-07-05 21:04:03 [INFO] Validation for orders: success=True
+2026-07-05 21:04:03 [INFO] Validation for order_items: success=True
+2026-07-05 21:04:03 [INFO] Validation result for users: rows 3/3 match=True checksum_match=True sample_match=True
+2026-07-05 21:04:03 [INFO] Validation result for orders: rows 3/3 match=True checksum_match=True sample_match=True
+2026-07-05 21:04:03 [INFO] Validation result for order_items: rows 3/3 match=True checksum_match=True sample_match=True
+2026-07-05 21:04:03 [INFO] Validation summary: 3 succeeded, 0 failed.
+2026-07-05 21:04:03 [INFO] Wrote JSON report: results\migration_report.json
+2026-07-05 21:04:03 [INFO] Wrote Markdown report: results\migration_report.md
+2026-07-05 21:04:03 [INFO] Command finished.
+2026-07-05 21:36:02 [INFO] Loaded config: config.yaml
+2026-07-05 21:36:02 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 21:36:02 [INFO] Target: 192.168.175.128/migration_demo
+2026-07-05 21:36:02 [INFO] Tables: users, orders, order_items
+2026-07-05 21:36:02 [INFO] Batch size: 1000
+2026-07-05 21:36:02 [INFO] Result directory: results
+2026-07-05 21:36:02 [INFO] Validating migrated data...
+2026-07-05 21:36:03 [INFO] Validation for users: success=True
+2026-07-05 21:36:03 [INFO] Validation for orders: success=True
+2026-07-05 21:36:03 [INFO] Validation for order_items: success=True
+2026-07-05 21:36:03 [INFO] Validation result for users: rows 3/3 match=True checksum_match=True sample_match=True
+2026-07-05 21:36:03 [INFO] Validation result for orders: rows 3/3 match=True checksum_match=True sample_match=True
+2026-07-05 21:36:03 [INFO] Validation result for order_items: rows 3/3 match=True checksum_match=True sample_match=True
+2026-07-05 21:36:03 [INFO] Validation summary: 3 succeeded, 0 failed.
+2026-07-05 21:36:03 [INFO] Wrote JSON report: results\migration_report.json
+2026-07-05 21:36:03 [INFO] Wrote Markdown report: results\migration_report.md
+2026-07-05 21:36:03 [INFO] Command finished.
+2026-07-05 22:06:51 [INFO] Loaded config: config.yaml
+2026-07-05 22:06:51 [INFO] Source: 127.0.0.1/migration_source
+2026-07-05 22:06:51 [INFO] Target: 192.168.175.128/migration_demo
+2026-07-05 22:06:51 [INFO] Tables: users, orders, order_items
+2026-07-05 22:06:51 [INFO] Batch size: 1000
+2026-07-05 22:06:51 [INFO] Result directory: results
+2026-07-05 22:06:51 [INFO] No action option provided; running full workflow: create tables, migrate data, validate.
+2026-07-05 22:06:51 [INFO] Creating YMatrix tables from MySQL information_schema...
+2026-07-05 22:06:52 [INFO] Dropping target table if exists: users
+2026-07-05 22:06:52 [INFO] Creating target table: users
+2026-07-05 22:06:52 [INFO] Dropping target table if exists: orders
+2026-07-05 22:06:52 [INFO] Creating target table: orders
+2026-07-05 22:06:52 [INFO] Dropping target table if exists: order_items
+2026-07-05 22:06:52 [INFO] Creating target table: order_items
+2026-07-05 22:06:52 [INFO] Create table summary: 3 succeeded, 0 failed.
+2026-07-05 22:06:52 [INFO] Migrating data from MySQL to YMatrix...
+2026-07-05 22:06:52 [INFO] Migrating table: users
+2026-07-05 22:06:53 [INFO] Migrated 103 rows from users
+2026-07-05 22:06:53 [INFO] Migrating table: orders
+2026-07-05 22:06:53 [INFO] Migrated 303 rows from orders
+2026-07-05 22:06:53 [INFO] Migrating table: order_items
+2026-07-05 22:06:56 [INFO] Migrated 903 rows from order_items
+2026-07-05 22:06:56 [INFO] Data migration summary: 3 succeeded, 0 failed, 1309 rows migrated.
+2026-07-05 22:06:56 [INFO] Validating migrated data...
+2026-07-05 22:06:56 [INFO] Validation for users: success=True
+2026-07-05 22:06:56 [INFO] Validation for orders: success=True
+2026-07-05 22:06:56 [INFO] Validation for order_items: success=True
+2026-07-05 22:06:56 [INFO] Validation result for users: rows 103/103 match=True checksum_match=True sample_match=True
+2026-07-05 22:06:56 [INFO] Validation result for orders: rows 303/303 match=True checksum_match=True sample_match=True
+2026-07-05 22:06:56 [INFO] Validation result for order_items: rows 903/903 match=True checksum_match=True sample_match=True
+2026-07-05 22:06:56 [INFO] Validation summary: 3 succeeded, 0 failed.
+2026-07-05 22:06:56 [INFO] Wrote JSON report: results\migration_report.json
+2026-07-05 22:06:56 [INFO] Wrote Markdown report: results\migration_report.md
+2026-07-05 22:06:56 [INFO] Command finished.

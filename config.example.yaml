@@ -1,0 +1,39 @@
+source:
+  type: mysql
+  host: 127.0.0.1
+  port: 3306
+  user: root
+  password: your_mysql_password
+  database: migration_source
+  charset: utf8mb4
+
+target:
+  type: ymatrix
+  host: 127.0.0.1
+  port: 5432
+  user: your_ymatrix_user
+  password: your_ymatrix_password
+  database: migration_demo
+  schema: public
+
+migration:
+  tables:
+    - users
+    - orders
+    - order_items
+  batch_size: 1000
+  drop_if_exists: true
+
+validation:
+  enabled: true
+  checksum: true
+  sample_compare: true
+  sample_size: 10
+  order_by_primary_key: true
+
+output:
+  result_dir: results
+  json_report: migration_report.json
+  markdown_report: migration_report.md
+  log_file: migration.log
+
