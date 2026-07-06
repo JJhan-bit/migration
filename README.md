@@ -12,7 +12,7 @@
 
 ## 1. 项目目标
 
-本项目是一个用于 FDE 数据库方向笔试的 Python 命令行工具，目标是将 MySQL 数据库 `migration_source` 中的表结构和数据迁移到通过 PostgreSQL 协议连接的 YMatrix 数据库 `migration_demo`，并对迁移结果进行校验和报告输出。
+本项目是一个面向 MySQL 到 YMatrix 数据迁移的 Python 命令行工具，目标是将 MySQL 数据库 `migration_source` 中的表结构和数据迁移到通过 PostgreSQL 协议连接的 YMatrix 数据库 `migration_demo`，并对迁移结果进行校验和报告输出。
 
 当前支持的核心能力包括：
 
@@ -33,13 +33,38 @@
 
 ## 2. 环境依赖
 
-运行环境：
+运行本项目需要准备三类环境：Python、数据库、命令行工具。
+
+### 2.1 Python 环境
 
 - Python 3.10 或以上
+- 建议使用虚拟环境，避免和系统里其他 Python 项目互相影响
+
+检查 Python 版本：
+
+```cmd
+python --version
+```
+
+如果输出版本低于 `3.10`，需要先安装 Python 3.10 或更高版本。
+
+### 2.2 数据库环境
+
 - MySQL 数据库，源库名为 `migration_source`
 - YMatrix 数据库，通过 PostgreSQL 协议连接，目标库名为 `migration_demo`
+- MySQL 命令行客户端，用于导入初始化 SQL 和生成数据
 
-Python 依赖：
+检查本机是否能使用 MySQL 命令：
+
+```cmd
+mysql --version
+```
+
+如果提示 `mysql` 不是内部或外部命令，说明 MySQL 客户端没有安装，或者没有加入系统 `PATH`。
+
+### 2.3 Python 依赖
+
+项目运行需要以下 Python 包：
 
 | 依赖 | 用途 |
 | --- | --- |
@@ -54,12 +79,72 @@ Python 依赖：
 
 建议按下面顺序准备环境和数据。
 
-### 3.1 安装项目依赖
+### 3.1 进入项目目录
 
-进入项目根目录后，使用 editable 方式安装：
+先进入项目根目录：
+
+```cmd
+cd /d D:\实习\migration
+```
+
+如果你的项目放在其他路径，把上面的路径替换成自己的项目路径。
+
+### 3.2 创建 Conda 环境
+
+如果本机已经安装 Conda，可以直接创建 Python 3.10 环境。
+
+先检查是否有 Conda：
+
+```cmd
+conda --version
+```
+
+如果能正常输出 Conda 版本，继续执行：
+
+```cmd
+conda create -n migration-tool python=3.10
+```
+
+启用环境：
+
+```cmd
+conda activate migration-tool
+```
+
+启用后检查 Python 版本：
+
+```cmd
+python --version
+```
+
+如果输出类似 `Python 3.10.x`，说明当前命令行已经在使用 Conda 环境中的 Python 3.10。
+
+如果没有 Conda，或者 `conda --version` 无法执行，需要先安装 Python 3.10 以上版本，然后再继续后面的依赖安装步骤。
+
+Python 官方下载地址：
+
+```text
+https://www.python.org/downloads/
+```
+
+### 3.3 安装项目依赖
+
+先升级 pip：
+
+```cmd
+python -m pip install --upgrade pip
+```
+
+安装项目和运行依赖：
 
 ```cmd
 python -m pip install -e .
+```
+
+安装完成后，检查命令是否可用：
+
+```cmd
+migration-tool --help
 ```
 
 安装后可以直接使用命令：
@@ -81,7 +166,7 @@ set PYTHONPATH=src
 python -m migration_tool.cli --config config.yaml
 ```
 
-### 3.2 准备配置文件
+### 3.4 准备配置文件
 
 复制配置模板：
 
@@ -91,7 +176,9 @@ copy config.example.yaml config.yaml
 
 然后编辑 `config.yaml`，填写真实的 MySQL 和 YMatrix 账号、密码、host、端口和数据库名。
 
-### 3.3 初始化 MySQL 源库
+注意：`config.yaml` 里会包含真实账号密码，项目已经通过 `.gitignore` 忽略该文件，不建议提交到 Git。
+
+### 3.5 初始化 MySQL 源库
 
 先执行项目自带 SQL，创建源库和三张源表：
 
@@ -106,7 +193,7 @@ mysql -h 127.0.0.1 -P 3306 -u root -p migration_source < sql\table.sql
 mysql -h 127.0.0.1 -P 3306 -u root -p migration_source < sql\insert_data.sql
 ```
 
-### 3.4 生成并导入更多测试数据
+### 3.6 生成并导入更多测试数据
 
 当前项目提供了数据生成器，可以生成更多符合 `users`、`orders`、`order_items` 表结构的数据：
 
