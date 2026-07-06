@@ -50,17 +50,35 @@ python --version
 
 ### 2.2 数据库环境
 
-- MySQL 数据库，源库名为 `migration_source`
-- YMatrix 数据库，通过 PostgreSQL 协议连接，目标库名为 `migration_demo`
+- MySQL 数据库：建议使用 MySQL 8.0.x，源库名为 `migration_source`
+- YMatrix 数据库：版本为 YMatrix 5.2.1，通过 PostgreSQL 协议连接，目标库名为 `migration_demo`
 - MySQL 命令行客户端，用于导入初始化 SQL 和生成数据
 
-检查本机是否能使用 MySQL 命令：
+本项目当前本机验证的 MySQL 客户端版本为：
+
+```text
+MySQL 8.0.39
+```
+
+检查本机是否能使用 MySQL 命令，并查看 MySQL 客户端版本：
 
 ```cmd
 mysql --version
 ```
 
 如果提示 `mysql` 不是内部或外部命令，说明 MySQL 客户端没有安装，或者没有加入系统 `PATH`。
+
+查看 MySQL 服务端版本：
+
+```cmd
+mysql -h 127.0.0.1 -P 3306 -u root -p -e "SELECT VERSION();"
+```
+
+查看 YMatrix 服务端版本时，可以在 YMatrix 客户端或兼容 PostgreSQL 协议的查询工具中执行：
+
+```sql
+SELECT version();
+```
 
 ### 2.3 Python 依赖
 
@@ -388,12 +406,6 @@ Markdown 报告包含：
 - 校验结果
 - 逐表详情
 - 抽样不一致明细
-
-当前单元测试结果：
-
-```text
-37 passed
-```
 
 ## 7. 已知限制
 
